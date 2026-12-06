@@ -479,7 +479,7 @@ async function resolveVoraSession(req: NextRequest): Promise<VoraSession | null>
   return null;
 }
 
-// ── POST handler ──────────────────────────────────────────────────────────────
+// ──— POST handler ──────────────────────────────────────────────────────────────
 
 export async function POST(req: NextRequest) {
   // Auth
